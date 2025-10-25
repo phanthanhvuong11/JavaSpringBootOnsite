@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=demo
+    username: sa
+    password: yourStrong(!)Password
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+  batch:
+    initialize-schema: always
+
+jwt:
+  secret: mySecretKey123456789012345678901234567890
+  expiration: 86400
+
+logging:
+  config: classpath:log4j2.xml
